@@ -1,5 +1,5 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join } from 'node:path';
 
 // The Funniest Gym Excuse — one line, at most 200 characters.
 const ENTRY =
