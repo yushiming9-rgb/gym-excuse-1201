@@ -6,6 +6,6 @@ const ENTRY =
   'Skipping today — I read that rest days are important, and my body has been resting since 2019 out of caution.';
 
 const out = process.env.MAKEFUN_OUTPUT_DIR || '/output';
-mkdirSync(dirname(out), { recursive: true });
+mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'entry.txt'), ENTRY, 'utf8');
 console.log('entry.txt written:', ENTRY.length, 'chars');
